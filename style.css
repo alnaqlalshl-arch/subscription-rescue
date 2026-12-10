@@ -1,0 +1,33 @@
+:root{--ink:#1d1b1c;--ink2:#5c5658;--line:#e7e3e1;--bg:#fbf9f8;--card:#fff;--teal:#0f766e;--red:#d92d3a;--sand:#f4efec}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:var(--bg);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:28px;margin:8px 0 4px}
+h2{font-size:19px;margin:28px 0 10px}
+p{margin:6px 0}
+.sub{color:var(--ink2)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+button{font:inherit;cursor:pointer;min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+button.primary{background:var(--teal);border-color:var(--teal);color:#fff}
+button.ghost{border-color:transparent;background:transparent}
+button.sel{background:var(--teal);border-color:var(--teal);color:#fff}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+label{display:block;color:var(--ink2);font-size:14px;margin:14px 0 4px}
+input,textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.two{display:grid;grid-template-columns:2fr 1fr;gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}
+.card .head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:600}
+.card .meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--ink2);font-size:14px}
+.urgent{color:var(--red);font-weight:600}
+.badge{display:inline-block;background:var(--sand);border-radius:6px;padding:2px 8px;font-size:13px;margin-top:6px}
+.total{font-size:30px;font-weight:700;color:var(--teal)}
+.total small{font-size:15px;color:var(--ink2);font-weight:400}
+.err{color:var(--red);margin:8px 0}
+.status{color:var(--ink2);margin:8px 0}
+.note{border-inline-start:3px solid var(--line);padding:4px 12px;color:var(--ink2);font-size:14px;margin-top:28px}
+.guide{margin-top:10px;font-size:14px;background:var(--sand);padding:10px 12px;border-radius:8px}
+bdi{unicode-bidi:isolate}
+footer{margin-top:24px;font-size:13px;color:var(--ink2)}
+#install{display:none}
